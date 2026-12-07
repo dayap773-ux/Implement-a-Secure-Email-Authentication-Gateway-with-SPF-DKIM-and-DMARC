@@ -1,0 +1,3 @@
+From: Billing <billing@example.com>
+Authentication-Results: mx.receiver.test; spf=pass smtp.mailfrom=example.com; dkim=pass header.d=example.com; dmarc=pass header.from=example.com
+Received-SPF: pass (mx.receiver.test: domain of example.com designates 192.0.2.1 as permitted sender)
